@@ -35,7 +35,7 @@ const [count,setCount] = useState(0)
   <div className="container px-5 py-24 mx-auto">
     <h1 className='text-center mb-20'>
       <p className="pb-10">これまで、マーケティング業界に数年財務分析を行っていました。現在はIT業界でシステム構築に従事しながら副業としてwebサイトやWebAppを個人として受注しています。また、投資やコンサルティングも積極的に行っており、ご相談されたい方はコンタクトお待ちしております。</p>
-    <p>以下に個人としての成果物を公開していｍす。主にSNSなどのchatアプリの構築をReactのjsやtsで実装しています。また、Pythonを使ってＡＩによる株価の予測サイトを構築しました。また数件の事業所のwebサイトの構築に多岐にわたります。</p>
+    <p>以下に個人としての成果物を公開しています。主にSNSなどのchatアプリの構築をReactのjsやtsで実装しています。また、Pythonを使ってＡＩによる株価の予測サイトを構築しました。また数件の事業所のwebサイトの構築に多岐にわたります。</p>
     </h1>
   </div>
 {/* {カードのdivタグ} */}
@@ -46,6 +46,7 @@ const [count,setCount] = useState(0)
    </div>
   <div className="md:w-1/3 p-4">
    </div>
+
     </div>
    <div className="bg-gray-100 rounded-lg p-8">
     <div className="flex items-center mb-3">
